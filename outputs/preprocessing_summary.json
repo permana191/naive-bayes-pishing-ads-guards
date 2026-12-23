@@ -1,0 +1,13 @@
+{
+  "initial_rows": 303,
+  "missing_values_dropped": 1,
+  "duplicate_urls_dropped": 102,
+  "final_clean_rows": 200,
+  "class_distribution": {
+    "legitimate_good_0": 50,
+    "phishing_bad_1": 150
+  },
+  "mean_url_length_good": 31.06,
+  "mean_url_length_bad": 50.52,
+  "random_seed": 301240037
+}
